@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<title>Sweet Spot Leader preview</title>
+<script>
+(function () {
+  var base = '/thesweetspotleader', p = location.pathname;
+  if (p.indexOf(base + '/') === 0) p = p.slice(base.length);
+  if (/^\/v[12]\//.test(p)) { location.replace(base + '/' + p.split('/')[1] + '/'); return; }
+  location.replace(base + '/v1' + p + location.search + location.hash);
+})();
+</script></head>
+<body><p><a href="/thesweetspotleader/">Go to the Sweet Spot Leader preview</a></p></body></html>

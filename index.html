@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sweet Spot Leader website preview</title>
+<link rel="icon" href="/thesweetspotleader/v2/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d3c55;--ink:#0a2433;--yellow:#fec00f;--orange:#f04801;--soft:#34505f;--line:#e3ddd2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+main{width:min(1040px,100% - 32px);margin:0 auto;padding:48px 0}
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow)}
+.eyebrow::before{content:'';width:28px;height:2px;background:var(--yellow)}
+h1{margin:0 0 14px;font-size:clamp(30px,4.6vw,48px);font-weight:400;line-height:1.12;letter-spacing:-.02em}
+h1 b{font-weight:800;color:var(--yellow)}
+.lead{max-width:620px;margin:0 0 36px;font-size:17px;line-height:1.6;color:#d3dee5}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+a.card{display:flex;flex-direction:column;padding:28px;border-radius:4px;background:#fff;color:var(--ink);text-decoration:none;border-top:5px solid var(--yellow);transition:transform .2s,box-shadow .2s}
+a.card+a.card{border-top-color:var(--orange)}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgb(0 0 0/.25)}
+a.card:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.tag{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+h2{margin:10px 0 10px;font-size:24px;font-weight:800;letter-spacing:-.01em}
+.card p{margin:0 0 22px;font-size:15.5px;line-height:1.6;color:var(--soft);flex:1}
+.go{align-self:flex-start;padding:13px 18px;border-radius:4px;background:var(--navy);color:#fff;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.note{margin:28px 0 0;font-size:14px;color:#b9c8d1}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){a.card{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">Sweet Spot Leader website preview</p>
+<h1>Two versions of the new website, <b>side by side.</b></h1>
+<p class="lead">Both versions have the same pages, design and brand. They differ in how the homepage and the Certificate pages are structured and worded. Use the switch in the bottom corner of any page to see the same page in the other version.</p>
+<div class="grid">
+<a class="card" href="/thesweetspotleader/v1/">
+<span class="tag">Version 1</span>
+<h2>Restructured, original copy</h2>
+<p>The pages reordered following Jonny's response, keeping the copy we had already agreed on.</p>
+<span class="go">Open version 1 &rarr;</span>
+</a>
+<a class="card" href="/thesweetspotleader/v2/">
+<span class="tag">Version 2</span>
+<h2>Shorter, sharper copy</h2>
+<p>A shorter homepage with tighter copy and structure, built on the framework Jonny shared: the outcome first, faculty proof early, and price, time and next steps answered on the page.</p>
+<span class="go">Open version 2 &rarr;</span>
+</a>
+</div>
+<p class="note">Preview only, not indexed by search engines. Online booking on the Book a call page is being connected.</p>
+</main>
+</body>
+</html>
