@@ -1,0 +1,24 @@
+# Security and caching headers for the production host (Cloudflare Pages and Netlify read this
+# file; on Vercel the same rules go in vercel.json "headers"). GitHub Pages ignores it.
+# Kept to rules that cannot break the site: the Vimeo player, the JotForm and Graphy links and
+# mail links all keep working. A full Content-Security-Policy can follow once the contact-form
+# endpoint (PUBLIC_FORM_ENDPOINT) is chosen, since it must be allowed in connect-src.
+
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Content-Security-Policy: frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests
+
+# hashed build files never change: cache them for a year
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/media/*
+  Cache-Control: public, max-age=2592000
+
+/docs/*
+  Cache-Control: public, max-age=86400
